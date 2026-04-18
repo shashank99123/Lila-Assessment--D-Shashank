@@ -2,6 +2,7 @@
 
 A production-ready dark-theme dashboard for game level designers to visualize player movement, combat events, and behavioral patterns on LILA BLACK game minimaps using real telemetry data.
 
+Live Demo : https://shashankassessment.netlify.app/
 ## Features
 
 - **Interactive minimap** — Leaflet.js with CRS.Simple for pixel-accurate game-coordinate rendering
